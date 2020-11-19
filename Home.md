@@ -10,7 +10,7 @@ Welcome to the yogabook-linux wiki!
 6. Install Ubuntu as usual, boot into the new system
 7. Open the terminal emulator
 8. Install the android-libbase package: `sudo apt install android-libbase`
-9. Copy the archive [LINK] to the tablet, unpack it, go inside:
+9. Copy the archive [ubuntu-yb.tar.gz](https://github.com/jekhor/yogabook-linux/releases/download/livecd-5.10-rc3-1/ubuntu-yb.tar.gz) to the tablet, unpack it, go inside:
 `tar xavf ubuntu-yb.tar.gz; cd ubuntu-yb`
 10. Install the linux-image and wireless-regdb packages: `sudo dpkg -i linux-image-5.10.0-rc3-amd64_5.10~rc3-1_amd64.deb wireless-regdb_2020.04.29-2_all.deb`
 11. Copy contents of 'rootfs' directory to the root fs: `sudo cp -r rootfs/* /`
