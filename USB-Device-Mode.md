@@ -21,7 +21,7 @@ Connect the Yoga Book to another PC and check if it found new device.
 There are many EFI settings not available to change via BIOS Setup but may be changed in the EFI storage directly.
 Read Hans' [blogpost](https://hansdegoede.livejournal.com/25413.html) about OTG device mode and [this article](https://ristovski.github.io/posts/inside-insydeh2o/) about hidden BIOS settings to understand how this works.
 
-The 0x139 magic number is a offset for following setting value:
+The 0x139 magic number is an offset for following setting value:
 ```
 0x19650                         One Of: USB OTG Support, VarStoreInfo (VarOffset/VarName): 0x139, VarStore: 0x1234, QuestionId: 0xB5, Size: 1, Min: 0x0, Max 0x3, Step: 0x0 {05 91 DF 00 E0 00 B5 00 34 12 39 01 10 10 00 03 00}
 0x19661                                 One Of Option: Disabled, Value (8 bit): 0x0 {09 07 24 04 00 00 00}
