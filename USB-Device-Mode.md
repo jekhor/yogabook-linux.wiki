@@ -1,3 +1,5 @@
+Applies to YB1-X91F/L models.
+
 To enable the USB device mode (allowing to connect the Yoga Book to another computer via USB), you need to change hidden BIOS setting which enables DWC3 controller enumeration on the PCI bus.
 To make this, create a partition with FAT32 filesystem on a USB dongle and put a [grubx64.efi](https://fedorapeople.org/~jwrdegoede/grub-efi-setup_var/grubx64.efi) file as `/EFI/Boot/bootx64.efi` on the flash. Connect a keyboard and this USB dongle via the powered OTG USB hub, boot the Yoga Book from this flash and issue the command:
 `setup_var 0x139 1`
