@@ -1,4 +1,4 @@
-# Enabling of USB Device (gadget) mode
+## Enabling of USB Device (gadget) mode
 
 Applies to YB1-X91F/L models.
 
