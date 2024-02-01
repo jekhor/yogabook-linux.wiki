@@ -1,3 +1,5 @@
+# Enabling of USB Device (gadget) mode
+
 Applies to YB1-X91F/L models.
 
 To enable the USB device mode (allowing to connect the Yoga Book to another computer via USB), you need to change hidden BIOS setting which enables DWC3 controller enumeration on the PCI bus.
