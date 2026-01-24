@@ -4,5 +4,5 @@ Welcome to the yogabook-linux wiki!
 
 Incomplete manual about Windows installation on Android version of YogaBook: https://web.archive.org/web/20220516142318/https://poz1.com/windows-on-android-lenovo-yogabook/. Contains instructions how to boot from USB flash.
 
-## How to root
+## How to root YB1-X90F (Android version)
 https://xdaforums.com/t/root-yb1-x90l-how-to.3534268/
