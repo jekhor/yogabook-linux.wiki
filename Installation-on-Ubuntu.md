@@ -6,20 +6,28 @@ After you are done, follow the rest of the [Quickstart](https://github.com/jekho
 
 To setup the repository you first need to add the gpg key to your database, after that you add the repo. Please check below to find the command needed for your Ubuntu release.
 
-### 25.10 (Questioning Quokka)
+### 26.04 LTS (Resolute Raccon)
 
 ```
-sudo curl --fail --silent --show-error --output /etc/apt/keyrings/yogabook-archive-keyring.asc --url "https://gitlab.imanuel.dev/api/v4/projects/388/debian_distributions/questing/key.asc"
-echo 'deb [ signed-by=/etc/apt/keyrings/yogabook-archive-keyring.asc ] https://gitlab.imanuel.dev/api/v4/projects/388/packages/debian questing main' | sudo tee /etc/apt/sources.list.d/yogabook-project.list
-sudo apt-get update
+sudo curl https://packages.ulbricht.casa/api/packages/linux-yogabook/debian/repository.key -o /etc/apt/keyrings/forgejo-linux-yogabook.asc
+echo "deb [signed-by=/etc/apt/keyrings/forgejo-linux-yogabook.asc] https://packages.ulbricht.casa/api/packages/linux-yogabook/debian resolute main" | sudo tee -a /etc/apt/sources.list.d/forgejo.list
+sudo apt update
+```
+
+### 25.10 (Questing Quokka)
+
+```
+sudo curl https://packages.ulbricht.casa/api/packages/linux-yogabook/debian/repository.key -o /etc/apt/keyrings/forgejo-linux-yogabook.asc
+echo "deb [signed-by=/etc/apt/keyrings/forgejo-linux-yogabook.asc] https://packages.ulbricht.casa/api/packages/linux-yogabook/debian questing main" | sudo tee -a /etc/apt/sources.list.d/forgejo.list
+sudo apt update
 ```
 
 ### 24.04 LTS (Noble Numbat)
 
 ```
-sudo curl --fail --silent --show-error --output /etc/apt/keyrings/yogabook-archive-keyring.asc --url "https://gitlab.imanuel.dev/api/v4/projects/387/debian_distributions/noble/key.asc"
-echo 'deb [ signed-by=/etc/apt/keyrings/yogabook-archive-keyring.asc ] https://gitlab.imanuel.dev/api/v4/projects/387/packages/debian noble main' | sudo tee /etc/apt/sources.list.d/yogabook-project.list
-sudo apt-get update
+sudo curl https://packages.ulbricht.casa/api/packages/linux-yogabook/debian/repository.key -o /etc/apt/keyrings/forgejo-linux-yogabook.asc
+echo "deb [signed-by=/etc/apt/keyrings/forgejo-linux-yogabook.asc] https://packages.ulbricht.casa/api/packages/linux-yogabook/debian noble main" | sudo tee -a /etc/apt/sources.list.d/forgejo.list
+sudo apt update
 ```
 
 ## Install required packages
